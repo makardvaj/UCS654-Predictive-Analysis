@@ -1,0 +1,1 @@
+All the Class Assignments of the subject UCS654 : Predicitve Analysis Using Statistics done during the 3rd Year/6th Semester (Jan to May, 2026) at Thapar Instittute of Engineering and Technology, Patiala, India.
